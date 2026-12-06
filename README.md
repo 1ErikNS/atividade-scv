@@ -7,6 +7,7 @@
     <th>Intersse de aprendizado</th>
     <th>Motivo</th>
   </tr>
+
   <tr>
     <td>Thaís Alves Burity Rocha</td>
     <td>
@@ -17,4 +18,16 @@
     <td>Desenvolvimento de agentes de IA</td>
     <td>Explorar a automação de tarefas de Engenharia de Software para uma futura disciplina optativa.</td>
   </tr>
+
+  <<tr>
+    <td>Erik Nascimento da Silva</td>
+    <td>
+      <a href="https://github.com/1ErikNS">
+          github.com/1ErikNS
+        </a>
+    </td>
+    <td>Java</td>
+    <td>Aprofundar meus conhecimentos em java.</td>
+  </tr>
+
 </table>
